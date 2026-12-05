@@ -7,3 +7,11 @@ Advance restaurant orders through preparation, delivery and cancellation.
 Install Node 24.18+ and run `npm install`, `npm run dev` or `npm run build` for a type-checked production bundle.
 
 Local order board with sample records. Restaurant authentication and server integration are pending.
+
+## Project structure
+
+`src/domain/orders.ts` owns the model rules. The React screen lives in `src/ui` and the entry point mounts it. Browser integration lives in `src/infrastructure`.
+
+## Verification
+
+Run `npm test` and `npm run build` with Node 24 or newer.
