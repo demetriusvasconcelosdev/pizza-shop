@@ -1,10 +1,11 @@
-import React, { useEffect, useState } from "react";
+import { useState } from "react";
 import * as domain from "../domain/orders";
-import { useSaved } from "../infrastructure/useSaved";
+import { useSaved } from "./useSaved";
 import { money } from "./money";
+import { browserStorage } from "../infrastructure/browserStorage";
 export function App() {
   const stages = domain.stages;
-  const [orders, set] = useSaved("pizzas", [
+  const [orders, set] = useSaved(browserStorage, [
     { id: 1, name: "Margherita", total: 49, stage: 0 },
     { id: 2, name: "Calabresa", total: 55, stage: 1 },
   ]);
