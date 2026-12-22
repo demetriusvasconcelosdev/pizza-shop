@@ -15,3 +15,17 @@ Local order board with sample records. Restaurant authentication and server inte
 ## Verification
 
 Run `npm test` and `npm run build` with Node 24.18 or newer.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Localize o pedido de Margherita e selecione **Em preparo**. O cartão passa a oferecer a próxima etapa de entrega.
+
+**1. Pedido recebido**
+
+![Pedido recebido](docs/fluxo/1.png)
+
+**2. Margherita em preparo**
+
+![Margherita em preparo](docs/fluxo/2.png)
+<!-- /fluxo -->
